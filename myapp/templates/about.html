@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+    {% load static %}
+    <link rel="icon" href="{% static 'images/bmw.jpg' %} ">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>About</title>
+</head>
+<body>
+<a href="{% url 'my_home' %}">Homepage</a>
+<a href="{% url 'my_about' %}">Homepage</a>
+<a href="{% url 'my_cars' %}">Magari</a>
+<a href="{% url 'my_contact' %}">Contacts</a>
+<a href="{% url 'my_services' %}">services</a>
+<a href="{% url 'my_products' %}">products</a>
+<img src="{% static 'images/love.jpg' %}" alt="" width="200" height="200">
+<img src="{% static 'images/love2.jpg' %}" alt="" width="200" height="200" >
+<img src="{% static 'images/love3.jpg' %}" alt="" width="200" height="200" >
+
+</body>
+</html>

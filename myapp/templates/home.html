@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+    {% load static %}
+    <link rel="icon" href="{% static 'images/bmw.jpg' %} ">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Homepage</title>
+</head>
+<body>
+<a href="{% url 'my_home' %}">Homepage</a>
+<a href="{% url 'my_cars' %}">Magari</a>
+<a href="{% url 'my_contact' %}">Contacts</a>
+<a href="{% url 'my_services' %}">services</a>
+<a href="{% url 'my_products' %}">products</a>
+<h1>This is my first landing page</h1>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam debitis, omnis? Alias commodi cumque, cupiditate esse nesciunt nisi saepe sit.</p>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa dolores error harum inventore natus odit praesentium quae quisquam tempora, veniam.</p>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet earum fugiat fugit iste maxime nobis nostrum quaerat repellendus sapiente voluptatibus?</p>
+<img src="{% static 'images/home.jpg' %}" alt="" width="200" height="200">
+<img src="{% static 'images/home2.jpg' %}" alt="" width="200" height="200">
+<img src="{% static 'images/home3.jpg' %}" alt="" width="200" height="200">
+
+</body>
+</html>
